@@ -1,0 +1,6 @@
+dash
+pandas
+yfinance
+numpy
+plotly
+gunicorn
